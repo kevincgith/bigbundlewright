@@ -60,14 +60,14 @@ export const STATUS_FRONT: Record<DocStatus, string> = {
 };
 
 export const STATUS_LEGEND = [
-  'Status of documents (PD 5.6 para 3; RHC O.27 r.4): '
+  'Status of documents (RHC O.27 r.4): '
   + '"Authentic" = deemed authentic under O.27 r.4, or agreed to be authentic; '
   + '"Inclusion only" = agreed for inclusion in the bundle only; '
   + '"Evidence" = also agreed to be admissible as evidence of its contents, subject to submissions on weight.',
 ];
 
 export const FRONT_LEGEND = [
-  'Marked under PD 5.6 para 3. Category (3) documents are agreed as evidence of their contents; '
+  'Category (3) documents are agreed as evidence of their contents; '
   + 'a party may still reserve objection to admissibility on the ground of irrelevance.',
 ];
 

@@ -9,7 +9,7 @@ import type { IndexColumn } from './layout-index.ts';
 export const ZH = {
   index: '索引',
   masterIndex: '總索引',
-  statusOfDocuments: '文件狀況（實務指示5.6第3段）',
+  statusOfDocuments: '文件狀況',
   /** Bundle names. */
   bundle: '文件冊',
   coreBundle: '核心文件冊',
@@ -41,12 +41,12 @@ export const ZH = {
     evidence_of_contents: '(3) 亦同意作為其內容的證據，惟須視乎其分量',
   } satisfies Record<DocStatus, string>,
   statusLegend:
-    '文件狀況（實務指示5.6第3段；《高等法院規則》第27號命令第4條規則）：'
+    '文件狀況（《高等法院規則》第27號命令第4條規則）：'
     + '「真實」指根據第27號命令第4條規則當作真實或同意為真實的文件；'
     + '「僅供納入」指只同意納入文件冊的文件；'
     + '「內容可作證據」指亦同意可接納為其內容的證據的文件，惟須就其分量作出陳詞。',
   frontLegend:
-    '按實務指示5.6第3段標示。第(3)類文件已同意作為其內容的證據；'
+    '第(3)類文件已同意作為其內容的證據；'
     + '任何一方仍可以不相關為理由，保留反對接納該等文件的權利。',
 } as const;
 

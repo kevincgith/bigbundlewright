@@ -107,7 +107,7 @@ describe('bilingual headings', () => {
     const t = (await readText(A.bytes)).map((x) => x.text.replace(/\s/g, ''));
     const front = t.slice(0, A.frontSheetPages).join('');
     const index = t.slice(A.frontSheetPages).join('');
-    for (const s of ['STATUSOFDOCUMENTS', '文件狀況（實務指示5.6第3段）', '當作真實', '僅同意納入文件冊']) expect(front).toContain(s);
+    for (const s of ['STATUSOFDOCUMENTS', '文件狀況', '當作真實', '僅同意納入文件冊']) expect(front).toContain(s);
     for (const s of ['INDEX', '索引', '編號', '日期', '文件描述', '狀況', '頁碼', '真實', '文件冊A']) expect(index).toContain(s);
     // Bilingual layout must still match the plan (the build would throw otherwise).
     expect(A.prelimPages).toBe(r.plan.main.volumes[0].prelimPageCount);

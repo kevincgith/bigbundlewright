@@ -132,7 +132,7 @@ function layoutPrelims(project: Project, ts: Typeset, kind: BundleKind, rows: Pl
   const { fonts, bi: b } = ts;
   const line = bi(b, `${volName.toUpperCase()}  (pages ${range})`, `${zhBundleName(kind, letter, volName)}（${zhPages(range)}）`);
   const front: IndexPageLayout[] = s.frontSheet && kind !== 'transcripts'
-    ? layoutIndex(fonts, heading(project, fonts, line, bi(b, 'STATUS OF DOCUMENTS (PD 5.6 para 3)', ZH.statusOfDocuments), `${project.case.actionNo} — ${volName} — Status of documents (continued)`),
+    ? layoutIndex(fonts, heading(project, fonts, line, bi(b, 'STATUS OF DOCUMENTS', ZH.statusOfDocuments), `${project.case.actionNo} — ${volName} — Status of documents (continued)`),
       biColumns(FRONT_COLUMNS, b), safeRows(frontSheetRows(project, rows, b), fonts), s.index, b ? [...FRONT_LEGEND, ZH.frontLegend] : FRONT_LEGEND)
     : [];
   const legend = kind === 'transcripts' ? [] : b ? [...STATUS_LEGEND, ZH.statusLegend] : STATUS_LEGEND;
