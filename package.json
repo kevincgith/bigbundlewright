@@ -2,7 +2,7 @@
   "name": "bigbundle-wright",
   "version": "0.2.0",
   "private": true,
-  "description": "Big Bundle Wright: court bundles fit for a 大狀. Browser-only PD 5.6 trial bundle builder.",
+  "description": "Big Bundle Wright: court bundles fit for big lawyers. Browser-only PD 5.6 trial bundle builder.",
   "license": "MPL-2.0",
   "type": "module",
   "engines": {

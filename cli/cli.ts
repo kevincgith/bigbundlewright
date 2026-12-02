@@ -11,7 +11,7 @@ import {
 } from '../src/engine/index.ts';
 import { analyse, initProject, loadFonts, loadProjectSources } from './node-support.ts';
 
-const HELP = `Big Bundle Wright: court bundles fit for a 大狀 (PD 5.6)
+const HELP = `Big Bundle Wright: court bundles fit for big lawyers (PD 5.6)
 
 Usage:
   bigbundle-wright init <folder> [-o project.json] [--action "HCA 1234/2025"] [--title "Chan v Wong"]

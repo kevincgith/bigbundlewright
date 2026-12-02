@@ -1,6 +1,6 @@
 # Big Bundle Wright: Stage 1 design
 
-*Court bundles fit for a 大狀*
+*Court bundles fit for big lawyers*
 
 Status: **decided** (24 Nov 2026). You asked me to make the calls; the decisions are in §6. This doc covers the reference
 analysis, the PD 5.6 reading, the proposed structure and data model, the licence

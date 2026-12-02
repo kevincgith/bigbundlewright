@@ -1,6 +1,6 @@
 # Big Bundle Wright
 
-*Court bundles fit for a 大狀*
+*Court bundles fit for big lawyers*
 
 Big Bundle Wright is a free web tool that turns a set of PDFs into trial bundles following Hong Kong
 **Practice Direction 5.6** (Documents for Use at Trial, effective 2 April 2009). It is published on
